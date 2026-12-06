@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1882-process-tasks-using-servers) |
+| [2097-valid-arrangement-of-pairs](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 ## Combinatorics
 |  |
 | ------- |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -257,4 +260,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0096-unique-binary-search-trees) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
