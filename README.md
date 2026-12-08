@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0567-permutation-in-string](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0567-permutation-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0567-permutation-in-string](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0567-permutation-in-string) |
 | [1202-smallest-string-with-swaps](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1202-smallest-string-with-swaps) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0076-minimum-window-substring) |
 | [0567-permutation-in-string](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0567-permutation-in-string) |
 | [2747-count-zero-request-servers](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2747-count-zero-request-servers) |
