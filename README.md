@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0035-search-insert-position) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0485-max-consecutive-ones) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0704-binary-search) |
 | [1201-ugly-number-iii](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
