@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0069-sqrtx) |
 | [0704-binary-search](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0704-binary-search) |
 | [1201-ugly-number-iii](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0002-add-two-numbers) |
+| [0069-sqrtx](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0069-sqrtx) |
 | [0096-unique-binary-search-trees](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0096-unique-binary-search-trees) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -312,4 +314,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/2301-match-substring-after-replacement) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/pyxsh/Leetcode-DSA-Journey/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
